@@ -1,6 +1,6 @@
 # Debt Snowball
 
-**A private, offline-first payoff planner for credit-card debt.**
+**A free, open source, offline-first payoff planner for credit-card debt.**
 
 You type in what you owe. It tells you exactly what to pay, when to pay it, and
 the month you will finally be free. Nothing leaves your machine.

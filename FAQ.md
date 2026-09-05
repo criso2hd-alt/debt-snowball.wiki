@@ -132,8 +132,12 @@ reproduce the problem are better anyway.
 
 ## What licence is it under?
 
-None yet. All rights reserved until one is chosen. If you want to do something
-specific with the code, open an issue and ask.
+[MIT](https://github.com/criso2hd-alt/debt-snowball/blob/main/LICENSE). Use it,
+modify it, fork it, redistribute it, build something commercial on it — all
+fine. The only condition is that you keep the copyright notice.
+
+It also comes with no warranty, which for a tool that does financial arithmetic
+is worth reading literally: check the numbers before you act on them.
 
 ## Is this financial advice?
 
