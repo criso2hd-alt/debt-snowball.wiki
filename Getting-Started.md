@@ -2,7 +2,24 @@
 
 ## 1. Install
 
-### Desktop (recommended)
+### In your browser — nothing to install
+
+**[criso2hd-alt.github.io/debt-snowball](https://criso2hd-alt.github.io/debt-snowball/)**
+
+Open it and start. Works on Windows, Mac, Linux, Android and iPhone. No
+download, no sign-up, no account, and no login screen — skip straight to
+[step 3](#3-gather-your-numbers).
+
+Your plan is saved in that browser's local storage on that device. That means:
+
+- It never leaves your machine.
+- It does **not** sync to your other devices.
+- Clearing your browsing data, or using a private window, will erase it.
+
+If you want your plan on more than one device, or a backup file you control,
+use the desktop app.
+
+### Desktop app
 
 Download from the
 [latest release](https://github.com/criso2hd-alt/debt-snowball/releases/latest):

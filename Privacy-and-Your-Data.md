@@ -36,6 +36,15 @@ There is no launch ping and no polling.
 Your browser's `localStorage`, under the key `debt-snowball-state`, scoped to
 the site you loaded it from. Clearing site data deletes it.
 
+This applies to the hosted version at
+[criso2hd-alt.github.io/debt-snowball](https://criso2hd-alt.github.io/debt-snowball/)
+too. GitHub serves the page — static HTML, CSS and JavaScript — and then plays
+no further part. Your figures are typed into a page already running on your
+machine and are written to your own browser's storage. **Nothing you enter is
+ever sent back to GitHub or anywhere else.** You can confirm this in the Network
+tab of your browser's developer tools: after the page loads, there is no further
+traffic.
+
 ### Desktop app
 
 A JSON file in your user profile:

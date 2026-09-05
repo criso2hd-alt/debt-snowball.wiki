@@ -11,6 +11,15 @@ No. You type your balances in by hand, once a month. That is a deliberate
 design choice: it means there are no banking credentials to store and nothing to
 breach. See [Privacy and Your Data](Privacy-and-Your-Data).
 
+## Do I need Windows?
+
+No. There is a **[browser version](https://criso2hd-alt.github.io/debt-snowball/)**
+that runs on anything with a browser — Mac, Linux, Chromebook, Android, iPhone.
+Nothing to install.
+
+The desktop builds add a shared plan across your home network and a backup
+file. The browser version keeps everything in that one browser.
+
 ## Does it need internet?
 
 No. It works completely offline. The only network request it can ever make is

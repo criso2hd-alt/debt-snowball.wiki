@@ -5,7 +5,10 @@
 You type in what you owe. It tells you exactly what to pay, when to pay it, and
 the month you will finally be free. Nothing leaves your machine.
 
-[Download the latest release](https://github.com/criso2hd-alt/debt-snowball/releases/latest)
+**[Use it right now in your browser](https://criso2hd-alt.github.io/debt-snowball/)**
+— nothing to install, works on any device.
+
+[Download the desktop app](https://github.com/criso2hd-alt/debt-snowball/releases/latest)
 · [Source](https://github.com/criso2hd-alt/debt-snowball)
 · [Buy me a coffee](https://buymeacoffee.com/criso2hdj)
 
